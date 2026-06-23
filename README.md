@@ -1,4 +1,4 @@
-# Simplified README
+#  README
 
 
 # Customer Churn Prediction on AWS
